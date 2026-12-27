@@ -17,5 +17,6 @@ exponent--;
 }
 }
 printf("%d",power);
+return 0;
 }
 ```
